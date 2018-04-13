@@ -45,7 +45,7 @@ make install -j4 T=$RTE_TARGET DESTDIR=install
 RUN echo "Installing fastclick ..."
 
 ENV CLICK_DIR "$INSTALL_PATH/fastclick"
-ENV GIT_URL "https://github.com/tbarbette/fastclick"
+ENV GIT_URL "https://github.com/kthkaya/fastclick"
 
 RUN cd $INSTALL_PATH; \
 git clone $GIT_URL; \
