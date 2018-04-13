@@ -50,7 +50,7 @@ ENV GIT_URL "https://github.com/tbarbette/fastclick"
 RUN cd $INSTALL_PATH; \
 git clone $GIT_URL; \
 cd $CLICK_DIR; \
-./build_click.sh
+trframework/build_click.sh
 
 ######
 #Done#
